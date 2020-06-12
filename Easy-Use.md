@@ -23,6 +23,7 @@ iOSとWindows PCの場合は[Windows用 iCloud](https://support.apple.com/ja-jp/
 これも簡単な操作でできます  
 
 スクショファイルを選択したらマウスの右クリックででてくるメニューから「送る(N)」→「圧縮(ZIP形式)フォルダ」を選択するだけです
+
 ![ZIP圧縮](https://user-images.githubusercontent.com/62515228/84461810-5b08ad80-aca8-11ea-8e99-a0fd97d2b054.png)
 
 ## ③ZIPファイルをサイトに送信する
