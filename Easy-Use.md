@@ -16,6 +16,7 @@
 
 iOSとWindows PCの場合は[Windows用 iCloud](https://support.apple.com/ja-jp/HT204283)をインストールするのがお手軽です  
 以下はインストール後のWindows 8.1でのエクスプローラーの画面ですが、左側の「お気に入り」に登録された「iCloudフォト」の「ダウンロード」をクリックすると表示されるフォルダにスクショを撮影するたびファイルが送り込まれるようになります
+
 ![iCloudフォト](https://user-images.githubusercontent.com/62515228/84461444-6d361c00-aca7-11ea-9fdf-a40d9aa43341.png)
 
 ## ②PCでスクショをZIPファイルにする
