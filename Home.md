@@ -1,19 +1,23 @@
 # 新イベント(新章)追加フロー
+
+## kazemai.jsonの更新(dropPriorityはここにしか入ってない)
+   * kazemai.jsonの更新
+   * phash_battleに存在しない(新)アイテム(id, name)の追記
+
+
 ## アイテム・概念礼装データの仮登録: hash_drop.json の作成
 まずはfgosccalc用のアイテム・概念礼装とfgosccnt用の概念礼装データを登録する
-
-1. kazemai.jsonの更新(dropPriorityはここにしか入ってない)
-2. update.py の実行
+1. update.py の実行
 
 ## アイテムデータの本登録: hash_drop.json の再作成
 fgosccnt でアイテムデータを認識できるようにする
 
-1. アイテムデータの入ったスクショを用意してfgosccnt -d で処理
+1. アイテムデータの入った**バトルリザルトの**スクショを用意してfgosccnt -d で処理
 2. でてきた該当アイテムのハッシュ値をhash_battle.csvに登録
 3. update.py の実行
 
 ## クエストデータの登録: (イベント名).json の作成
 1. 種火以外埋まった戦利品表のスクショを入手して fgosccalc などで処理させる
-  - または#FGO周回カウンタなどからドロップ情報を得る
+   * または#FGO周回カウンタなどからドロップ情報を得る
 2. クエスト名とidはextract_event.pyで取得して (イベント名).csv を作成
 3. 処理したデータで (イベント名).csv にドロップリストを追記してmake_event_quest.pyを実行して (イベント名).jsonを作成
