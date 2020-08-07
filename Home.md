@@ -6,6 +6,11 @@
    * kazemai.jsonの更新
    * phash に存在しない(新)アイテム(name, shortname)の追記　shortname.csv
    * 入ってはいけないアイテムをブラックリストファイルの編集で除外 item_bl.txt, ce_bl.txt
+### item_bl.txt の編集
+shortname.csv からイベント交換アイテム以外の全てを登録(属性ではじかれているものもある)
+
+※shortname.csvに間違って残っていても悪さをするといったことはない
+
 ### ce_bl.txt の編集
 イベント限定概念礼装で報酬で5枚のみ提供され、クエストでドロップしないものを追加
 
