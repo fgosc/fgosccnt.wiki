@@ -5,6 +5,7 @@
 
    * kazemai.jsonの更新
    * phash に存在しない(新)アイテム(name, shortname)の追記　shortname.csv
+   * 入ってはいけないアイテムをブラックリストファイルの編集で除外 item_bl.txt, ce_bl.txt
 
 ## アイテム・概念礼装データの仮登録: hash_drop.json の作成
 ※画像データは Game API にしか入っていない
