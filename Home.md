@@ -1,8 +1,10 @@
 # 新イベント(新章)追加フロー
 
-## kazemai.jsonの更新(dropPriorityはここにしか入ってない)
+## kazemai.jsonの更新: get_data.py の実行
+(dropPriorityはここにしか入ってない)
+
    * kazemai.jsonの更新
-   * phash に存在しない(新)アイテム(id, name)の追記　shortname.csv
+   * phash に存在しない(新)アイテム(name, shortname)の追記　shortname.csv
 
 ## アイテム・概念礼装データの仮登録: hash_drop.json の作成
 ※画像データは Game API にしか入っていない
