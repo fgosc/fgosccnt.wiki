@@ -6,6 +6,7 @@
 
 
 ## アイテム・概念礼装データの仮登録: hash_drop.json の作成
+※画像データは Game API にしか入っていない
 まずはfgosccalc用のアイテム・概念礼装とfgosccnt用の概念礼装データを登録する
 1. update.py の実行
 
