@@ -2,7 +2,7 @@
 
 ## kazemai.jsonの更新(dropPriorityはここにしか入ってない)
    * kazemai.jsonの更新
-   * phash に存在しない(新)アイテム(id, name)の追記
+   * phash に存在しない(新)アイテム(id, name)の追記　shortname.csv
 
 ## アイテム・概念礼装データの仮登録: hash_drop.json の作成
 ※画像データは Game API にしか入っていない
